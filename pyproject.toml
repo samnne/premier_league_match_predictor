@@ -1,0 +1,12 @@
+[project]
+name = "prem-match-predictor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "pandas>=2.3.3",
+    "requests>=2.32.5",
+    "scikit-learn>=1.8.0",
+]
